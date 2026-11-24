@@ -1,101 +1,24 @@
 * { box-sizing: border-box; }
 
-html, body {
-  margin: 0;
-  height: 100%;
-  overflow: hidden;
-}
-
 body {
-  font-family: var(--font-cinzel), Georgia, serif;
-  background: radial-gradient(ellipse at center, #2b2418 0%, #120f0a 100%);
-  color: #f1e3c2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 16px;
-}
-
-h1 {
-  font-size: clamp(1.4rem, 4vw, 2.6rem);
-  max-width: 900px;
-  margin: 0 0 32px;
-  text-shadow: 0 2px 12px rgba(212, 175, 55, 0.35);
-}
-
-/* Reserva o espaço dos botões no layout; eles mesmos ficam "position: fixed" */
-.buttons-slot {
-  height: 56px;
-  width: 100%;
-}
-
-.btn {
-  position: fixed;
-  left: 0;
-  top: 0;
-  padding: 12px 28px;
-  font-family: inherit;
-  font-size: 1rem;
-  font-weight: 700;
-  border-radius: 8px;
-  border: 2px solid #d4af37;
-  cursor: pointer;
-  white-space: nowrap;
-  user-select: none;
-  will-change: transform;
-}
-
-#btn-yes { background: #d4af37; color: #1a140c; }
-#btn-no  { background: #3a2f20; color: #f1e3c2; }
-
-#toast {
-  position: fixed;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: #3a2f20;
-  border: 1px solid #d4af37;
-  padding: 10px 18px;
-  border-radius: 8px;
-  font-size: 0.9rem;
-  opacity: 0;
-  transition: opacity 0.3s;
-  pointer-events: none;
-}
-#toast.show { opacity: 1; }
-
-#victory {
-  position: fixed;
-  inset: 0;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 16px;
-  background: rgba(10, 8, 5, 0.92);
-}
-#victory.show { display: flex; }
-
-#victory .card {
-  max-width: 720px;
-  padding: 40px 32px;
-  border: 2px solid #d4af37;
-  border-radius: 12px;
-  background: #2b2418;
-  animation: rise 0.6s ease-out;
-}
-#victory h2 {
-  margin: 0 0 16px;
-  font-size: clamp(1.3rem, 3.5vw, 2.2rem);
-  color: #d4af37;
-}
-#victory p {
   margin: 0;
-  font-size: clamp(1rem, 2.5vw, 1.3rem);
-  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #ffffff;
+  color: #1f2328;
+  text-align: center;
 }
-@keyframes rise {
-  from { opacity: 0; transform: translateY(20px) scale(0.95); }
-  to   { opacity: 1; transform: none; }
-}
+
+main { max-width: 640px; }
+
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 16px; }
+
+p { font-size: 1.125rem; line-height: 1.6; margin: 0 0 24px; }
+
+.total { font-weight: 600; }
+
+a { color: #0969da; font-weight: 600; }
