@@ -4,7 +4,7 @@ async function getTotalContents() {
   try {
     const response = await fetch(
       "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1",
-      { cache: "no-store" },
+      { next: { revalidate: 60 }, signal: AbortSignal.timeout(5000) },
     );
     if (!response.ok) return null;
     return Number(response.headers.get("x-pagination-total-rows"));
