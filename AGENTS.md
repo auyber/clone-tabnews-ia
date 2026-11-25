@@ -17,6 +17,8 @@ As versões exatas estão no `package.json`.
 npm run dev      # servidor de desenvolvimento
 npm run build    # build de produção
 npm run start    # servir o build
+npm run lint     # verificar o código com ESLint
+npm run format   # formatar o código com Prettier
 ```
 
 ## Convenções
